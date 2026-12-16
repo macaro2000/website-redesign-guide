@@ -284,7 +284,6 @@ export const sections = [
   { id: "curating", label: "Curating" },
   { id: "teaching", label: "Teaching" },
   { id: "publications", label: "Publications" },
-  { id: "interviews", label: "Interviews" },
   { id: "lectures", label: "Lectures, Conferences & Exhibitions" },
   { id: "fellowships", label: "Fellowships" },
   { id: "boards", label: "Boards & Memberships" },
