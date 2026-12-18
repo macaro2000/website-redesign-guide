@@ -23,7 +23,7 @@ export const person = {
   bio: "Dr. Mario A. Caro is a researcher, curator, and critic of contemporary art, having published widely on the history, theory, and criticism of contemporary Indigenous arts. His work within the academy complements his engagements with Indigenous communities to focus on community-led art production and exhibition practices.",
   roles: [
     { title: "Former President and Honorary Member", org: "Res Artis", href: "http://resartis.org/en/", img: cvImages["signature%20bug.gif"] },
-    { title: "Core Organizer of Caribbean Cultural Platform; Member of the Board", org: "Tilting Axis", href: "https://tiltingaxis.org/", img: cvImages["tilting%20axis_300.png"] },
+    { title: "Core Organizer of Caribbean Cultural Platform", org: "Tilting Axis", href: "https://tiltingaxis.org/", img: cvImages["tilting%20axis_300.png"] },
     { title: "Moving Triennale 2014", org: "Moving Triennale", href: "http://movingtriennale.com/?p=2367", img: cvImages["Moving%20Triennale%202014.jpg"] },
     { title: "Res Artis General Meeting, Tokyo 2012", org: "Res Artis Tokyo", href: "http://www.resartis2012tokyo.com/en/index.html", img: cvImages["resartis.jpg"] },
   ],
